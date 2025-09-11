@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Hotline</title>
+    <!-- Daisy UI cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav class="flex flex-col md:flex-row justify-between mx-8 p-6">
+      <div class="flex gap-2">
+        <img class="w-16" src="./assets/logo.png" alt="" />
+        <h2 class="text-2xl font-extrabold text-green-800">
+          Emergency <br />
+          Service
+        </h2>
+      </div>
+      <div class="flex flex-col md:flex-row gap-2 mt-5 md:mt-2">
+        <button
+          class="btn bg-green-100 rounded-4xl px-8 py-7 text-xl border-none"
+        >
+          <span id="hearts-count">0</span>
+          <img src="./assets/heart.png" class="w-8" alt="" />
+        </button>
+        <button
+          class="btn bg-green-100 rounded-4xl px-8 py-7 text-xl border-none"
+        >
+          <span id="coins-count">100</span>
+          <img src="./assets/coin.png" class="w-8" alt="" />
+        </button>
+        <button
+          class="btn bg-green-600 text-white rounded-4xl px-8 py-7 text-xl border-none"
+        >
+          <span id="copy-count">0</span> Copy
+        </button>
+      </div>
+    </nav>
+    <section class="hero-section">
+      <div
+        class="text-center text-white pt-2 h-[350px] md:h-[300px] bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223]"
+      >
+        <img src="./assets/logo-dark.png" class="w-30 mx-auto mt-5" alt="" />
+        <h2 class="text-3xl md:text-4xl font-bold mt-5">
+          Emergency Service Directory
+        </h2>
+        <p class="text-xl mt-5">
+          Government Emergency Services at Your Fingertip - A Project by
+          Government of the People’s Republic of Bangladesh
+        </p>
+      </div>
+    </section>
+    <main class="grid grid-cols-1 md:grid-cols-4 gap-5 bg-green-50 px-14 py-12">
+      <div
+        class="cards-section col-span-3 grid grid-cols-1 md:grid-cols-3 gap-5"
+      >
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/emergency.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">National Emergency Number</h2>
+            <p class="text-lg text-gray-500 font-medium">National Emergency</p>
+            <p class="text-3xl font-bold mt-5">999</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              All
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/police.png"
+                class="bg-blue-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Police Helpline Number</h2>
+            <p class="text-lg text-gray-500 font-medium">Police</p>
+            <p class="text-3xl font-bold mt-5">999</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              Police
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/emergency.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Fire Service Number</h2>
+            <p class="text-lg text-gray-500 font-medium">Fire Service</p>
+            <p class="text-3xl font-bold mt-5">999</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              Fire
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/ambulance.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Ambulance Service</h2>
+            <p class="text-lg text-gray-500 font-medium">Ambulance</p>
+            <p class="text-3xl font-bold mt-5">1994-999999</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              Health
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/emergency.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Women & Child Helpline</h2>
+            <p class="text-lg text-gray-500 font-medium">
+              Women & Child Helpline
+            </p>
+            <p class="text-3xl font-bold mt-5">109</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              Help
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/emergency.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Anti-Corruption Helpline</h2>
+            <p class="text-lg text-gray-500 font-medium">Anti-Corruption</p>
+            <p class="text-3xl font-bold mt-5">106</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              Govt.
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/emergency.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Electricity Helpline</h2>
+            <p class="text-lg text-gray-500 font-medium">Electricity Outage</p>
+            <p class="text-3xl font-bold mt-5">16216</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              Electricity
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/emergency.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Brac Helpline</h2>
+            <p class="text-lg text-gray-500 font-medium">Brac</p>
+            <p class="text-3xl font-bold mt-5">16445</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              NGO
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl text-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="bg-white shadow h-full w-full rounded-xl p-8">
+            <div class="flex justify-between items-center">
+              <img
+                src="./assets/emergency.png"
+                class="bg-red-100 rounded-2xl p-3 w-14"
+                alt=""
+              />
+              <i
+                class="fa-regular fa-heart text-gray-400 text-2xl heart-icon"
+              ></i>
+            </div>
+            <h2 class="text-2xl font-bold mt-5">Bangladesh Railway Helpline</h2>
+            <p class="text-lg text-gray-500 font-medium">Bangladesh Railway</p>
+            <p class="text-3xl font-bold mt-5">163</p>
+            <div
+              class="badge badge-ghost p-4 rounded-3xl bg-gray-100 text-gray-600 text-base mt-2"
+            >
+              Travel
+            </div>
+            <div class="mt-4 flex gap-2">
+              <button
+                class="copy-btn btn w-1/2 rounded-xl text-base bg-white text-gray-500"
+              >
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+              <button
+                class="call-btn btn w-1/2 rounded-xl tefxt-base bg-green-600 text-[#e2e2e2]"
+              >
+                <i class="fa-solid fa-phone"></i> Call
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <aside class="col-span-1">
+        <div class="bg-white p-8 rounded-xl shadow">
+          <div class="bg-white rounded-xl">
+            <div class="flex justify-between items-center">
+              <h2 class="text-2xl font-semibold">
+                <i class="fa-regular fa-clock text-gray-400"></i> Call History
+              </h2>
+              <button
+                id="clear-btn"
+                class="btn text-2xl rounded-full px-10 py-8 bg-green-600 text-white"
+              >
+                Clear
+              </button>
+            </div>
+            <div id="history-list"></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+    <script src="./script/script.js"></script>
+  </body>
+</html>
